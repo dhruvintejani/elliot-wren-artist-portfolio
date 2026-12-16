@@ -16,10 +16,10 @@ export const metadata = {
 export default function JournalPage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero journal-hero">
         <Image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=90" alt="Open road through a wide landscape" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> NOTES FROM THE ROAD</span>
           <h1>Little<br/><em>moments.</em></h1>
