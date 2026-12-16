@@ -22,13 +22,13 @@ export default function Home() {
       <header className="site-header">
         <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
-          <a href="/about" onClick={() => setMenuOpen(false)}>The story</a>
-          <a href="/music" onClick={() => setMenuOpen(false)}>Music</a>
-          <a href="/live" onClick={() => setMenuOpen(false)}>Live</a>
-          <a href="/journal" onClick={() => setMenuOpen(false)}>Journal</a>
-          <a href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</a>
+          <Link href="/about" onClick={() => setMenuOpen(false)}>The story</Link>
+          <Link href="/music" onClick={() => setMenuOpen(false)}>Music</Link>
+          <Link href="/live" onClick={() => setMenuOpen(false)}>Live</Link>
+          <Link href="/journal" onClick={() => setMenuOpen(false)}>Journal</Link>
+          <Link href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</Link>
         </nav>
-        <a className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></a>
+        <Link className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></Link>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
           {menuOpen ? <X/> : <Menu/>}
         </button>
