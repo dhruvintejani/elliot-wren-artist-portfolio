@@ -3,34 +3,21 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Menu, Play, X } from "lucide-react";
-import { useState } from "react";
+import { ArrowDown, ArrowUpRight, Play } from "lucide-react";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const reveal = {
     hidden: { opacity: 0, y: 34, filter: "blur(8px)" },
     visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.9, ease } }
   };
 
   return (
-    <main>
-      <header className="site-header">
-        <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
-        <nav className={menuOpen ? "nav-links open" : "nav-links"}>
-          <Link href="/about" onClick={() => setMenuOpen(false)}>The story</Link>
-          <Link href="/music" onClick={() => setMenuOpen(false)}>Music</Link>
-          <Link href="/live" onClick={() => setMenuOpen(false)}>Live</Link>
-          <Link href="/journal" onClick={() => setMenuOpen(false)}>Journal</Link>
-          <Link href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</Link>
-        </nav>
-        <Link className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></Link>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
-          {menuOpen ? <X/> : <Menu/>}
-        </button>
-      </header>
+    <main id="main-content">
+      <SiteHeader/>
 
       <section className="hero" aria-label="Elliot Wren introduction">
         <div className="hero-image">
@@ -122,11 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="footer section-pad" id="contact">
-        <div className="section-kicker">04 / LET’S MAKE A MOMENT</div>
-        <div className="footer-main"><h2>Have a good<br/><em>feeling?</em></h2><Link className="contact-orb" href="/book">LET’S TALK <ArrowUpRight size={18}/></Link></div>
-        <div className="footer-bottom"><Link href="/" className="wordmark">EW<span>.</span></Link><span>INDEPENDENTLY MADE · EVERYWHERE PLAYED</span><a href="https://instagram.com" target="_blank" rel="noreferrer">INSTAGRAM <ArrowUpRight size={13}/></a><span>© 2026 ELLIOT WREN</span></div>
-      </footer>
+      <SiteFooter/>
     </main>
   );
 }
