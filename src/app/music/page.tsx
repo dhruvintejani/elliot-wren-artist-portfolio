@@ -19,10 +19,10 @@ const tracks = [
 export default function MusicPage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero music-hero">
         <Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=2200&q=90" alt="Singer on stage beneath warm lights" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> SONGS FOR THE IN-BETWEEN</span>
           <h1>Listen<br/><em>closely.</em></h1>
