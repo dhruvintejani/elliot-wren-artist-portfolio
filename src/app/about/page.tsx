@@ -25,7 +25,7 @@ export default function AboutPage() {
         <span className="inner-hero-index">01 — THE STORY</span>
       </section>
       <section className="story-block section-pad">
-        <div className="section-kicker">ROOTED IN CURIOSITY</div>
+        <Reveal className="section-kicker">ROOTED IN CURIOSITY</Reveal>
         <Reveal className="story-grid">
           <h2>Music has always<br/>been a way <em>home.</em></h2>
           <div className="story-copy">
@@ -36,19 +36,19 @@ export default function AboutPage() {
         </Reveal>
       </section>
       <section className="about-image-section">
-        <div className="about-wide-image">
+        <Reveal className="about-wide-image">
           <Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=2200&q=90" alt="Elliot performing in a quiet, intimate venue" fill sizes="100vw"/>
-        </div>
-        <div className="about-image-caption"><span>THE QUIET BEFORE THE FIRST NOTE</span><span>ON STAGE, IN THE MOMENT</span></div>
+        </Reveal>
+        <Reveal className="about-image-caption"><span>THE QUIET BEFORE THE FIRST NOTE</span><span>ON STAGE, IN THE MOMENT</span></Reveal>
       </section>
       <section className="values-section section-pad">
-        <div className="section-kicker">THE WAY I SEE IT</div>
+        <Reveal className="section-kicker">THE WAY I SEE IT</Reveal>
         <Reveal className="values-grid">
           <article><span>01</span><h3>Stay curious.</h3><p>Keep listening. Keep learning. Let every new room and every new voice change the way you hear the world.</p></article>
           <article><span>02</span><h3>Make it honest.</h3><p>The best performances are not perfect. They are present, generous and true to the feeling of the moment.</p></article>
           <article><span>03</span><h3>Leave it better.</h3><p>Whether it is a small room or a festival stage, the aim is always to leave a little more warmth behind.</p></article>
         </Reveal>
-        <Link className="text-link" href="/live">See Elliot live <ArrowUpRight size={16}/></Link>
+        <Reveal><Link className="text-link" href="/live">See Elliot live <ArrowUpRight size={16}/></Link></Reveal>
       </section>
       <SiteFooter/>
     </main>
