@@ -48,7 +48,7 @@ export default function Home() {
         <motion.div className="section-kicker" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
         <div className="intro-grid">
           <motion.h2 initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
-          <motion.div className="intro-copy" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
+          <motion.div className="intro-copy" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>
             <p className="lead">I make music for the in-between moments — the late-night drives, the rooms full of strangers, the seconds that somehow become memories.</p>
             <p>From intimate acoustic sets to festival stages, every performance begins with the same belief: music is a place we can meet, wherever we come from.</p>
             <Link className="text-link" href="/about">A little more about Elliot <ArrowUpRight size={16}/></Link>
@@ -83,7 +83,7 @@ export default function Home() {
           <Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="Atmospheric live concert stage" fill sizes="100vw"/>
         </div>
         <div className="live-overlay"/>
-        <motion.div className="live-content" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
+        <motion.div className="live-content" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>
           <span className="eyebrow"><span className="eyebrow-line"/> THE LIVE EXPERIENCE</span>
           <h2>More than<br/>a <em>setlist.</em></h2>
           <p>Every room has a rhythm. Every crowd has a story. I want to find both.</p>
