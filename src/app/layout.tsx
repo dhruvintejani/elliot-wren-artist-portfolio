@@ -28,20 +28,11 @@ export const metadata: Metadata = {
     siteName: "Elliot Wren",
     type: "website",
     locale: "en_GB",
-    images: [
-      {
-        url: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=90",
-        width: 1200,
-        height: 630,
-        alt: "Live audience beneath concert lights"
-      }
-    ]
   },
   twitter: {
     card: "summary_large_image",
     title: "Elliot Wren — Singer, Performer & Storyteller",
     description: "Music made to move you. Moments made to stay.",
-    images: ["https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=90"]
   }
 };
 
