@@ -44,4 +44,4 @@ Production build:
 npm run build
 ```
 
-The booking form currently opens the visitor's email application with the enquiry details pre-filled. It does not send to a server endpoint.
+The booking form currently opens the visitor's email application with the enquiry details pre-filled. It does not send to a server endpoint. Before using the site for real enquiries, replace `hello@elliotwrenmusic.com` in the booking page and booking form with an approved inbox. Replace the editorial and gallery photography with approved artist imagery before presenting the site as a real artist portfolio.
