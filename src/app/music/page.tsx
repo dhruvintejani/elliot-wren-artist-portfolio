@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Disc3 } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Reveal } from "@/components/reveal";
 
 export const metadata = {
   title: "Music — Elliot Wren",
@@ -17,7 +18,7 @@ const tracks = [
 
 export default function MusicPage() {
   return (
-    <main>
+    <main id="main-content">
       <section className="inner-hero music-hero">
         <Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=2200&q=90" alt="Singer on stage beneath warm lights" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
@@ -31,7 +32,7 @@ export default function MusicPage() {
       </section>
       <section className="release-feature section-pad">
         <div className="section-kicker">THE LATEST RELEASE · 2026</div>
-        <div className="release-grid">
+        <Reveal className="release-grid">
           <div className="release-cover">
             <Image src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1300&q=90" alt="Moody evening sky artwork" fill sizes="(max-width: 760px) 100vw, 50vw"/>
             <span>EW / 001</span>
@@ -46,11 +47,11 @@ export default function MusicPage() {
               <a className="text-link" href="https://music.apple.com/" target="_blank" rel="noreferrer">Apple Music <ArrowUpRight size={16}/></a>
             </div>
           </div>
-        </div>
+        </Reveal>
       </section>
       <section className="track-section section-pad">
         <div className="section-heading"><div className="section-kicker">A FEW MORE NOTES</div><p>Collected along<br/>the way.</p></div>
-        <div className="track-list">
+        <Reveal className="track-list">
           {tracks.map((track) => (
             <article className="track-row" key={track.number}>
               <span className="track-number">{track.number}</span>
@@ -60,7 +61,7 @@ export default function MusicPage() {
               <a href="https://open.spotify.com/" target="_blank" rel="noreferrer" aria-label={`Listen to ${track.title}`}><ArrowUpRight/></a>
             </article>
           ))}
-        </div>
+        </Reveal>
         <p className="music-note">More songs are always on the way. Follow along for new releases and live sessions.</p>
       </section>
       <section className="music-quote"><p>“A song should feel like<br/>someone <em>understands.</em>”</p><span>ELLIOT WREN</span></section>
