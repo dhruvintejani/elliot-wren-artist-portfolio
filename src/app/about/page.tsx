@@ -13,10 +13,10 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero about-hero">
         <Image src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=2200&q=90" alt="Portrait of a musician" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> THE PERSON BEHIND THE MUSIC</span>
           <h1>The story<br/><em>so far.</em></h1>
