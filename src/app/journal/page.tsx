@@ -35,7 +35,7 @@ export default function JournalPage() {
               <div className="journal-feature-image"><Image src={`https://images.unsplash.com/${entry.image}?auto=format&fit=crop&w=1100&q=85`} alt={entry.imageAlt} fill sizes="(max-width: 760px) 100vw, 42vw"/></div>
               <div className="journal-feature-copy"><span>{entry.category} · {entry.date}</span><h2>{entry.title}</h2><p>{entry.excerpt}</p><span className="text-link">Read the note <ArrowUpRight size={16}/></span></div>
               <span className="journal-feature-index">0{index+1}</span>
-            </article>
+            </Link>
           ))}
         </Reveal>
       </section>
