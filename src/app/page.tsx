@@ -6,14 +6,15 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Reveal } from "@/components/reveal";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Home() {
   const reduceMotion = useReducedMotion();
   const reveal = {
-    hidden: { opacity: 0, y: 34, filter: "blur(8px)" },
-    visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: reduceMotion ? 0 : 0.9, ease } }
+    hidden: { opacity: 0, y: 34, scale: 0.985, filter: "blur(6px)" },
+    visible: { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", transition: { duration: reduceMotion ? 0 : 0.9, ease } }
   };
 
   return (
@@ -44,7 +45,7 @@ export default function Home() {
       </section>
 
       <section className="intro section-pad" id="story">
-        <motion.div className="section-kicker" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
+        <motion.div className="section-kicker" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
         <div className="intro-grid">
           <motion.h2 initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
           <motion.div className="intro-copy" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
