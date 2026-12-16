@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Play } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -35,7 +35,7 @@ export default function Home() {
           <h1>Elliot<br/><em>Wren.</em></h1>
           <div className="hero-bottom">
             <p>Some songs find their way<br/>to places words cannot.</p>
-            <a className="round-play" href="#music" aria-label="Explore the music"><Play size={17} fill="currentColor"/></a>
+            <a className="round-play" href="#music" aria-label="Scroll to the music section"><ArrowDown size={18}/></a>
             <span className="hero-index">01 — 04</span>
           </div>
         </motion.div>
