@@ -13,10 +13,10 @@ export const metadata = {
 export default function BookPage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero book-hero">
         <Image src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=2200&q=90" alt="Concert stage waiting for the next performance" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> BOOKINGS & ENQUIRIES</span>
           <h1>Let’s make<br/><em>a moment.</em></h1>
