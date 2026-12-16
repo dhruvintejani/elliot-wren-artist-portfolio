@@ -8,7 +8,8 @@ const links = [
   { href: "/about", label: "The story" },
   { href: "/music", label: "Music" },
   { href: "/live", label: "Live" },
-  { href: "/journal", label: "Journal" }
+  { href: "/journal", label: "Journal" },
+  { href: "/gallery", label: "Gallery" }
 ];
 
 export function SiteHeader() {
