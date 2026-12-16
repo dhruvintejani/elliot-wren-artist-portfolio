@@ -21,7 +21,7 @@ export default function BookPage() {
           <h1>Let’s make<br/><em>a moment.</em></h1>
           <p>Tell us what you have in mind. We’ll take it from there.</p>
         </div>
-        <span className="inner-hero-index">05 — GET IN TOUCH</span>
+        <span className="inner-hero-index">06 — GET IN TOUCH</span>
       </section>
       <section className="booking-section section-pad">
         <div className="booking-intro">
