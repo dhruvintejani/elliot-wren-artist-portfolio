@@ -666,3 +666,54 @@ button:not(.gallery-tile):not(.gallery-filter):not(.gallery-close):not(.gallery-
   height:18px;
   margin:0;
 }
+
+
+/* Site-wide hover pass: consistent across every route, not only the homepage */
+:root{--hover-ink:#5f5a50;--hover-accent:#a85f43}
+a,button{ -webkit-tap-highlight-color:transparent }
+.nav-links a:hover,.header-cta:hover,.footer-nav a:hover,.footer-bottom>a:hover{color:#d58a68;opacity:1}
+.text-link:hover,.booking-email:hover,.story-back-link:hover,.story-article-nav a:hover,.related-story-link:hover{color:var(--hover-accent)}
+.light-link:hover,.booking-button:hover,.booking-submit:hover{color:#e0a080}
+.journal-card:hover>span:not(.journal-card-arrow),
+.journal-card:hover h3,
+.journal-feature-row:hover .journal-feature-copy h2,
+.related-story-card:hover h2,
+.related-story-card:hover p{color:var(--hover-ink);transition:color .3s ease}
+.journal-card-arrow{
+  display:grid;
+  place-items:center;
+  line-height:0;
+  padding:0;
+}
+.journal-card-arrow svg{
+  display:block;
+  width:18px;
+  height:18px;
+  transform:rotate(0deg);
+  transform-origin:center;
+  transition:transform .42s cubic-bezier(.22,1,.36,1);
+}
+.journal-card:hover .journal-card-arrow svg,
+.journal-feature-row:hover .journal-feature-copy .text-link svg,
+.related-story-card:hover .related-story-link svg,
+.track-row>a:hover svg,
+.formats-grid article>a:hover svg{transform:rotate(45deg)}
+.journal-card:hover .journal-card-arrow{background:var(--ink);color:var(--paper)}
+.journal-feature-row .text-link,
+.related-story-link{transition:color .3s ease,gap .3s ease}
+.journal-feature-row:hover .text-link,
+.related-story-card:hover .related-story-link{color:var(--hover-accent)}
+.values-grid article:hover h3,
+.formats-grid article:hover h3{color:var(--hover-accent);transition:color .3s ease}
+.gallery-tile:hover .gallery-tile-meta{color:#f2c5ae}
+.gallery-filter:hover{background:#3a3933;border-color:#3a3933;color:#fff}
+.gallery-filter.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.round-play:hover,.circle-link:hover,.showreel-play:hover,.gallery-close:hover,.gallery-navigation:hover{filter:brightness(.92)}
+.contact-orb:hover{filter:brightness(.9)}
+.booking-button,.booking-submit{transition:gap .3s ease,color .3s ease,filter .3s ease}
+.booking-button:hover,.booking-submit:hover{filter:brightness(1.08)}
+.menu-toggle:hover{color:#d58a68}
+a:focus-visible,button:focus-visible{outline-color:var(--accent)}
+@media(prefers-reduced-motion:reduce){
+  .journal-card-arrow svg{transition:none}
+}
