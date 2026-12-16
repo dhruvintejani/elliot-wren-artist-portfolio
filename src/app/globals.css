@@ -728,7 +728,6 @@ header.site-header,
   right:auto!important;
   bottom:auto!important;
   left:auto!important;
-  inset:auto 0 auto 0!important;
   transform:none!important;
   z-index:1000!important;
   display:flex;
