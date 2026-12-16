@@ -20,10 +20,28 @@ export const metadata: Metadata = {
   title: "Elliot Wren — Singer, Performer & Storyteller",
   description: "The official home of Elliot Wren. Discover music, live performances, stories and upcoming appearances.",
   metadataBase: new URL("https://elliot-wren-artist-portfolio.vercel.app"),
+  applicationName: "Elliot Wren",
+  category: "music",
   openGraph: {
     title: "Elliot Wren — Singer, Performer & Storyteller",
     description: "Music made to move you. Moments made to stay.",
-    type: "website"
+    siteName: "Elliot Wren",
+    type: "website",
+    locale: "en_GB",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=90",
+        width: 1200,
+        height: 630,
+        alt: "Live audience beneath concert lights"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Elliot Wren — Singer, Performer & Storyteller",
+    description: "Music made to move you. Moments made to stay.",
+    images: ["https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=90"]
   }
 };
 
