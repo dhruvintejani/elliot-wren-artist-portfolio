@@ -643,3 +643,26 @@ button:not(.gallery-tile):not(.gallery-filter):not(.gallery-close):not(.gallery-
 @media(prefers-reduced-motion:reduce){
   .booking-button::after{transition:none}
 }
+
+
+/* Higher-specificity reset wins over the journal card metadata span styling */
+.journal-card>.journal-card-arrow{
+  position:absolute;
+  right:0;
+  bottom:3px;
+  display:grid!important;
+  place-items:center!important;
+  width:38px;
+  height:38px;
+  margin:0!important;
+  padding:0!important;
+  font-size:0;
+  line-height:0!important;
+  transform:none!important;
+}
+.journal-card>.journal-card-arrow svg{
+  display:block;
+  width:18px;
+  height:18px;
+  margin:0;
+}
