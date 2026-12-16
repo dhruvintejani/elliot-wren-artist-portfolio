@@ -33,7 +33,7 @@ export default function AboutPage() {
             <p>Drawn to honest songwriting, warm arrangements and the electricity of a room full of people, Elliot moves between intimate acoustic performances and full-band shows with the same intention: make every moment matter.</p>
             <p>His sound lives somewhere between the familiar and the unexpected — shaped by the records he grew up with, the places he has travelled, and the people he has met along the way.</p>
           </div>
-        </div>
+        </Reveal>
       </section>
       <section className="about-image-section">
         <div className="about-wide-image">
