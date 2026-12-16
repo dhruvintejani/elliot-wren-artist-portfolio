@@ -719,19 +719,49 @@ a:focus-visible,button:focus-visible{outline-color:var(--accent)}
 }
 
 
-/* Definitive header positioning reset: keep the shared header in document flow on every route */
+/* Sticky shared header: stays visible at the top while the document scrolls */
 header.site-header,
 .site-header,
-.inner-hero > .site-header,
-.story-hero > .site-header,
 .not-found-page .site-header{
-  position:static!important;
-  inset:auto!important;
-  top:auto!important;
+  position:sticky!important;
+  top:0!important;
   right:auto!important;
   bottom:auto!important;
   left:auto!important;
+  inset:auto 0 auto 0!important;
   transform:none!important;
+  z-index:1000!important;
+  display:flex;
   width:100%;
   flex:none;
+  background:#242521!important;
+  color:#fff!important;
+}
+
+/* The journal-card arrow sits on a true flex centre, independent of text-span rules. */
+.journal-card>.journal-card-arrow{
+  position:absolute!important;
+  right:0!important;
+  bottom:3px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  box-sizing:border-box!important;
+  width:38px!important;
+  height:38px!important;
+  margin:0!important;
+  padding:0!important;
+  font-size:0!important;
+  line-height:0!important;
+  transform:none!important;
+}
+.journal-card>.journal-card-arrow svg{
+  position:static!important;
+  display:block!important;
+  flex:0 0 18px!important;
+  width:18px!important;
+  height:18px!important;
+  margin:0!important;
+  padding:0!important;
+  transform-origin:50% 50%;
 }
