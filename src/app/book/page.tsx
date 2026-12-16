@@ -25,16 +25,16 @@ export default function BookPage() {
         <span className="inner-hero-index">06 — GET IN TOUCH</span>
       </section>
       <section className="booking-section section-pad">
-        <div className="booking-intro">
+        <Reveal className="booking-intro">
           <div className="section-kicker">START A CONVERSATION</div>
           <h2>Good things<br/>start with <em>hello.</em></h2>
           <p>For live performances, private events, collaborations, press and everything in between, send a note with a few details. The team will get back to you.</p>
           <a className="booking-email" href="mailto:hello@elliotwrenmusic.com"><Mail size={18}/> hello@elliotwrenmusic.com <ArrowUpRight size={16}/></a>
           <div className="booking-location"><MapPin size={16}/> Based in London · Available worldwide</div>
-        </div>
+        </Reveal>
         <Reveal><BookingForm/></Reveal>
       </section>
-      <section className="booking-image"><Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="A crowd sharing a live music moment" fill sizes="100vw"/><span>HOPE TO SEE YOU OUT THERE.</span></section>
+      <Reveal className="booking-image"><Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="A crowd sharing a live music moment" fill sizes="100vw"/><span>HOPE TO SEE YOU OUT THERE.</span></section>
       <SiteFooter/>
     </main>
   );
