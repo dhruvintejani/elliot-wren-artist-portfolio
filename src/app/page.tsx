@@ -47,7 +47,7 @@ export default function Home() {
       <section className="intro section-pad" id="story">
         <motion.div className="section-kicker" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
         <div className="intro-grid">
-          <motion.h2 initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
+          <motion.h2 initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true, amount: 0.14, margin: "0px 0px -7% 0px" }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
           <motion.div className="intro-copy" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
             <p className="lead">I make music for the in-between moments — the late-night drives, the rooms full of strangers, the seconds that somehow become memories.</p>
             <p>From intimate acoustic sets to festival stages, every performance begins with the same belief: music is a place we can meet, wherever we come from.</p>
@@ -57,10 +57,11 @@ export default function Home() {
       </section>
 
       <section className="music section-pad" id="music">
-        <div className="section-heading">
+        <Reveal className="section-heading">
           <div className="section-kicker">02 / THE SOUND</div>
           <p>New music, old feelings.<br/>Always something honest.</p>
-        </div>
+        </Reveal>
+        <Reveal className="music-feature-reveal">
         <div className="music-feature">
           <div className="music-art">
             <Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1200&q=85" alt="Singer performing into a microphone" fill sizes="(max-width: 760px) 100vw, 55vw"/>
@@ -74,6 +75,7 @@ export default function Home() {
             <span className="track-meta">SINGLE / 04:12 / 2026</span>
           </div>
         </div>
+        </Reveal>
       </section>
 
       <section className="live" id="live">
@@ -91,23 +93,23 @@ export default function Home() {
       </section>
 
       <section className="journal section-pad" id="journal">
-        <div className="section-heading">
+        <Reveal className="section-heading">
           <div className="section-kicker">03 / NOTES FROM THE ROAD</div>
           <Link className="text-link" href="/journal">All stories <ArrowUpRight size={16}/></Link>
-        </div>
+        </Reveal>
         <div className="journal-grid">
-          <Link className="journal-card" href="/journal/the-long-way-home">
+          <Reveal className="journal-card-reveal" delay={0}><Link className="journal-card" href="/journal/the-long-way-home">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Open road through a quiet landscape" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
             <span>FIELD NOTES · 06.18.26</span><h3>The long way<br/>home.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
-          </Link>
-          <Link className="journal-card" href="/journal/why-the-room-matters">
+          </Link></Reveal>
+          <Reveal className="journal-card-reveal" delay={0.1}><Link className="journal-card" href="/journal/why-the-room-matters">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=85" alt="A musician sharing a song on stage" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
             <span>ON MUSIC · 05.02.26</span><h3>Why the room<br/>matters.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
-          </Link>
-          <Link className="journal-card" href="/journal/a-thousand-voices">
+          </Link></Reveal>
+          <Reveal className="journal-card-reveal" delay={0.2}><Link className="journal-card" href="/journal/a-thousand-voices">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85" alt="Crowd at a music festival" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
             <span>ON THE ROAD · 03.21.26</span><h3>A thousand<br/>voices.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
-          </Link>
+          </Link></Reveal>
         </div>
       </section>
 
