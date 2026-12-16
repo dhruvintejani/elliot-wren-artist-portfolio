@@ -94,17 +94,17 @@ export default function Home() {
           <Link className="text-link" href="/journal">All stories <ArrowUpRight size={16}/></Link>
         </div>
         <div className="journal-grid">
-          <article className="journal-card">
+          <Link className="journal-card" href="/journal/the-long-way-home">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Open road through a quiet landscape" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>FIELD NOTES · 06.18.26</span><h3>The long way<br/>home.</h3><Link href="/journal" aria-label="Read The long way home"><ArrowUpRight/></Link>
-          </article>
-          <article className="journal-card">
+            <span>FIELD NOTES · 06.18.26</span><h3>The long way<br/>home.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
+          </Link>
+          <Link className="journal-card" href="/journal/why-the-room-matters">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=85" alt="A musician sharing a song on stage" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>ON MUSIC · 05.02.26</span><h3>Why the room<br/>matters.</h3><Link href="/journal" aria-label="Read Why the room matters"><ArrowUpRight/></Link>
+            <span>ON MUSIC · 05.02.26</span><h3>Why the room<br/>matters.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
           </article>
-          <article className="journal-card">
+          <Link className="journal-card" href="/journal/a-thousand-voices">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85" alt="Crowd at a music festival" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>ON THE ROAD · 03.21.26</span><h3>A thousand<br/>voices.</h3><Link href="/journal" aria-label="Read A thousand voices"><ArrowUpRight/></Link>
+            <span>ON THE ROAD · 03.21.26</span><h3>A thousand<br/>voices.</h3><span className="journal-card-arrow" aria-hidden="true"><ArrowUpRight/></span>
           </article>
         </div>
       </section>
