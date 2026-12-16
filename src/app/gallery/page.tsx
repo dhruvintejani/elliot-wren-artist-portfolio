@@ -12,10 +12,10 @@ export const metadata = {
 export default function GalleryPage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero gallery-hero">
         <Image src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=2200&q=90" alt="Live music crowd beneath festival lights" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> A LIFE IN MOMENTS</span>
           <h1>Seen<br/><em>and felt.</em></h1>
