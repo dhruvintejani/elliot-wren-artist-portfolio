@@ -12,7 +12,7 @@ export default function Template({ children }: { children: React.ReactNode }) {
       key={pathname}
       initial={reduceMotion ? false : { opacity: 0, y: 18, filter: "blur(5px)" }}
       animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-      transition={{
+      transition={reduceMotion ? { duration: 0 } : {
         opacity: { duration: 0.48, ease: [0.22, 1, 0.36, 1] },
         y: { duration: 0.68, ease: [0.22, 1, 0.36, 1] },
         filter: { duration: 0.58, ease: [0.22, 1, 0.36, 1] }
