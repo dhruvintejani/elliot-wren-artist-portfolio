@@ -31,17 +31,20 @@ export function SiteHeader() {
     <header className="site-header">
       <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
       <nav className={open ? "nav-links open" : "nav-links"} aria-label="Main navigation" id="primary-navigation">
-        {links.map((link) => (
+        {links.map((link) => {
+          const isActive = pathname === link.href || pathname.startsWith(`${link.href}/`);
+          return (
           <Link
             key={link.href}
             href={link.href}
-            className={pathname === link.href ? "active" : undefined}
-            aria-current={pathname === link.href ? "page" : undefined}
+            className={isActive ? "active" : undefined}
+            aria-current={isActive ? "page" : undefined}
             onClick={() => setOpen(false)}
           >
             {link.label}
           </Link>
-        ))}
+          );
+        })}
       </nav>
       <Link className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></Link>
       <button className="menu-toggle" type="button" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="primary-navigation">
