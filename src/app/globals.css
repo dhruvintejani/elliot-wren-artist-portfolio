@@ -519,3 +519,67 @@ button:not(.gallery-tile):not(.gallery-filter):not(.gallery-close):not(.gallery-
 .journal-feature-row:focus-visible .journal-feature-copy .text-link::after{
   transform:scaleX(1);
 }
+
+
+/* Final pass: cover remaining small links and directional controls */
+.scroll-cue{
+  position:relative;
+  padding-bottom:8px;
+}
+.scroll-cue::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:1px;
+  background:currentColor;
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .42s cubic-bezier(.22,1,.36,1);
+}
+.scroll-cue:hover::after,
+.scroll-cue:focus-visible::after{transform:scaleX(1)}
+
+.gallery-navigation svg{
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.gallery-previous:hover svg,
+.gallery-previous:focus-visible svg{transform:translateX(-3px)}
+.gallery-next:hover svg,
+.gallery-next:focus-visible svg{transform:translateX(3px)}
+.gallery-close svg{
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.gallery-close:hover svg,
+.gallery-close:focus-visible svg{transform:rotate(90deg)}
+.booking-submit svg{
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.booking-submit:hover svg,
+.booking-submit:focus-visible svg{transform:translate(2px,-2px)}
+.menu-toggle:focus-visible,
+.round-play:focus-visible,
+.circle-link:focus-visible,
+.contact-orb:focus-visible,
+.showreel-play:focus-visible,
+.gallery-tile:focus-visible,
+.gallery-navigation:focus-visible,
+.gallery-close:focus-visible,
+.gallery-filter:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:4px;
+}
+@media(hover:none){
+  .scroll-cue::after{transform:scaleX(0)}
+  .gallery-previous:hover svg,
+  .gallery-next:hover svg,
+  .gallery-close:hover svg,
+  .booking-submit:hover svg{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .scroll-cue::after,
+  .gallery-navigation svg,
+  .gallery-close svg,
+  .booking-submit svg{transition:none}
+}
