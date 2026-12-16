@@ -34,7 +34,7 @@ export default function BookPage() {
         </Reveal>
         <Reveal><BookingForm/></Reveal>
       </section>
-      <Reveal className="booking-image"><Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="A crowd sharing a live music moment" fill sizes="100vw"/><span>HOPE TO SEE YOU OUT THERE.</span></section>
+      <Reveal className="booking-image"><Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="A crowd sharing a live music moment" fill sizes="100vw"/><span>HOPE TO SEE YOU OUT THERE.</span></Reveal>
       <SiteFooter/>
     </main>
   );
