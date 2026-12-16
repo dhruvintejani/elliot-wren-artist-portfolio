@@ -35,7 +35,7 @@ export default function LivePage() {
         <Reveal className="showreel-frame">
           <Image src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1900&q=90" alt="Wide view of an audience at a live concert" fill sizes="100vw"/>
           <div className="showreel-tint"/>
-          <a className="showreel-play" href="https://www.youtube.com/results?search_query=live+acoustic+music+performance" target="_blank" rel="noreferrer" aria-label="Explore live performance videos"><Play fill="currentColor" size={22}/></a>
+          <a className="showreel-play" href="https://www.youtube.com/results?search_query=Elliot+Wren+live+performance" target="_blank" rel="noreferrer" aria-label="Explore live performance videos"><Play fill="currentColor" size={22}/></a>
           <span>LIVE SESSION / SELECTED MOMENTS</span>
         </Reveal>
         <p className="showreel-caption">A live show should never feel like watching from the outside. It should feel like being part of something.</p>
