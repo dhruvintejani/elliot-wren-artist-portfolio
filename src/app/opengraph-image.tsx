@@ -23,7 +23,7 @@ export default function OpenGraphImage() {
       >
         <div style={{ position: "absolute", right: 72, top: 60, width: 1, height: 510, background: "rgba(238,233,223,.18)" }}/>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div style={{ fontSize: 34, letterSpacing: -3 }}>EW<span style={{ color: "#c98260" }}>.</span></div>
+          <div style={{ display: "flex", alignItems: "center", fontSize: 34, letterSpacing: -3 }}>EW<span style={{ color: "#c98260" }}>.</span></div>
           <div style={{ fontFamily: "Arial, sans-serif", fontSize: 12, letterSpacing: 4, color: "#b6b1a7" }}>INDEPENDENT ARTIST · LONDON / EVERYWHERE</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 0, marginTop: 8 }}>
