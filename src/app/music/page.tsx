@@ -31,7 +31,7 @@ export default function MusicPage() {
         <span className="inner-hero-index">02 — THE MUSIC</span>
       </section>
       <section className="release-feature section-pad">
-        <div className="section-kicker">THE LATEST RELEASE · 2026</div>
+        <Reveal className="section-kicker">THE LATEST RELEASE · 2026</Reveal>
         <Reveal className="release-grid">
           <div className="release-cover">
             <Image src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1300&q=90" alt="Moody evening sky artwork" fill sizes="(max-width: 760px) 100vw, 50vw"/>
@@ -50,7 +50,7 @@ export default function MusicPage() {
         </Reveal>
       </section>
       <section className="track-section section-pad">
-        <div className="section-heading"><div className="section-kicker">A FEW MORE NOTES</div><p>Collected along<br/>the way.</p></div>
+        <Reveal className="section-heading"><div className="section-kicker">A FEW MORE NOTES</div><p>Collected along<br/>the way.</p></Reveal>
         <Reveal className="track-list">
           {tracks.map((track) => (
             <article className="track-row" key={track.number}>
@@ -62,9 +62,9 @@ export default function MusicPage() {
             </article>
           ))}
         </Reveal>
-        <p className="music-note">More songs are always on the way. Follow along for new releases and live sessions.</p>
+        <Reveal><p className="music-note">More songs are always on the way. Follow along for new releases and live sessions.</p></Reveal>
       </section>
-      <section className="music-quote"><p>“A song should feel like<br/>someone <em>understands.</em>”</p><span>ELLIOT WREN</span></section>
+      <section className="music-quote"><Reveal><p>“A song should feel like<br/>someone <em>understands.</em>”</p><span>ELLIOT WREN</span></Reveal></section>
       <SiteFooter/>
     </main>
   );
