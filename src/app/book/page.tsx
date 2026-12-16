@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin } from "lucide-react";
+import { BookingForm } from "@/components/booking-form";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -31,12 +31,7 @@ export default function BookPage() {
           <a className="booking-email" href="mailto:hello@elliotwrenmusic.com"><Mail size={18}/> hello@elliotwrenmusic.com <ArrowUpRight size={16}/></a>
           <div className="booking-location"><MapPin size={16}/> Based in London · Available worldwide</div>
         </div>
-        <div className="booking-card">
-          <span className="tiny-label">A FEW DETAILS HELP</span>
-          <h3>What are you<br/><em>planning?</em></h3>
-          <p>Share your event date, location, format and a little about the occasion in your email.</p>
-          <a className="booking-button" href="mailto:hello@elliotwrenmusic.com?subject=Performance%20Enquiry&body=Hello%20Elliot%20team%2C%0A%0AI'd%20love%20to%20enquire%20about%20a%20performance.%0A%0AEvent%20type%3A%0ADate%3A%0ALocation%3A%0AAudience%20size%3A%0APerformance%20format%3A%0A%0AAdditional%20details%3A%0A">MAKE AN ENQUIRY <ArrowUpRight size={17}/></a>
-        </div>
+        <BookingForm/>
       </section>
       <section className="booking-image"><Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="A crowd sharing a live music moment" fill sizes="100vw"/><span>HOPE TO SEE YOU OUT THERE.</span></section>
       <SiteFooter/>
