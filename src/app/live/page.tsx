@@ -19,10 +19,10 @@ const formats = [
 export default function LivePage() {
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="inner-hero live-hero">
         <Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2200&q=90" alt="Crowd watching a live music performance" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="inner-hero-copy">
           <span className="eyebrow"><span className="eyebrow-line"/> THE LIVE EXPERIENCE</span>
           <h1>Feel it<br/><em>live.</em></h1>
