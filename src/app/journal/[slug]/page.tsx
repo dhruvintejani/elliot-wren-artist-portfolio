@@ -72,10 +72,10 @@ export default async function JournalStoryPage({ params }: JournalStoryProps) {
       </section>
 
       <article className="story-article">
-        <div className="story-article-meta">
+        <Reveal className="story-article-meta">
           <span>ELLIOT WREN</span>
           <span>{entry.readingTime}</span>
-        </div>
+        </Reveal>
         <Reveal className="story-article-body">
           <p className="story-article-intro">{entry.excerpt}</p>
           {entry.paragraphs.slice(0, 2).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -83,18 +83,18 @@ export default async function JournalStoryPage({ params }: JournalStoryProps) {
           {entry.paragraphs.slice(2).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           <div className="story-article-end"><span/> END OF NOTE <span/></div>
         </Reveal>
-        <div className="story-article-nav">
+        <Reveal className="story-article-nav">
           <Link href="/journal"><ArrowLeft size={15}/> ALL JOURNAL NOTES</Link>
           <Link href="/book">SAY HELLO <ArrowUpRight size={15}/></Link>
-        </div>
+        </Reveal>
       </article>
 
       <section className="related-stories section-pad">
-        <div className="section-heading">
+        <Reveal className="section-heading">
           <div className="section-kicker">KEEP WANDERING</div>
           <p>A couple more<br/>things to read.</p>
-        </div>
-        <div className="related-stories-grid">
+        </Reveal>
+        <Reveal className="related-stories-grid">
           {related.map((item) => (
             <Link href={`/journal/${item.slug}`} className="related-story-card" key={item.slug}>
               <div className="related-story-image">
@@ -106,7 +106,7 @@ export default async function JournalStoryPage({ params }: JournalStoryProps) {
               <span className="related-story-link">READ THE NOTE <ArrowUpRight size={16}/></span>
             </Link>
           ))}
-        </div>
+        </Reveal>
       </section>
       <SiteFooter/>
     </main>
