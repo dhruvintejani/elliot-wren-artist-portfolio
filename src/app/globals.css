@@ -717,3 +717,21 @@ a:focus-visible,button:focus-visible{outline-color:var(--accent)}
 @media(prefers-reduced-motion:reduce){
   .journal-card-arrow svg{transition:none}
 }
+
+
+/* Definitive header positioning reset: keep the shared header in document flow on every route */
+header.site-header,
+.site-header,
+.inner-hero > .site-header,
+.story-hero > .site-header,
+.not-found-page .site-header{
+  position:static!important;
+  inset:auto!important;
+  top:auto!important;
+  right:auto!important;
+  bottom:auto!important;
+  left:auto!important;
+  transform:none!important;
+  width:100%;
+  flex:none;
+}
