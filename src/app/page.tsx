@@ -26,6 +26,7 @@ export default function Home() {
           <a href="/music" onClick={() => setMenuOpen(false)}>Music</a>
           <a href="/live" onClick={() => setMenuOpen(false)}>Live</a>
           <a href="/journal" onClick={() => setMenuOpen(false)}>Journal</a>
+          <a href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</a>
         </nav>
         <a className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
