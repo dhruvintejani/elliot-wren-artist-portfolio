@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -10,9 +10,10 @@ import { SiteFooter } from "@/components/site-footer";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Home() {
+  const reduceMotion = useReducedMotion();
   const reveal = {
     hidden: { opacity: 0, y: 34, filter: "blur(8px)" },
-    visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.9, ease } }
+    visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: reduceMotion ? 0 : 0.9, ease } }
   };
 
   return (
@@ -30,7 +31,7 @@ export default function Home() {
         </div>
         <div className="hero-shade"/>
         <div className="hero-topline"><span>INDEPENDENT ARTIST · LONDON / EVERYWHERE</span><span>EST. IN SOUND & SOUL</span></div>
-        <motion.div className="hero-content" initial="hidden" animate="visible" variants={reveal}>
+        <motion.div className="hero-content" initial={reduceMotion ? false : "hidden"} animate="visible" variants={reveal}>
           <p className="eyebrow"><span className="eyebrow-line"/> SINGER · PERFORMER · STORYTELLER</p>
           <h1>Elliot<br/><em>Wren.</em></h1>
           <div className="hero-bottom">
@@ -43,10 +44,10 @@ export default function Home() {
       </section>
 
       <section className="intro section-pad" id="story">
-        <motion.div className="section-kicker" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
+        <motion.div className="section-kicker" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>01 / A LITTLE ABOUT ME</motion.div>
         <div className="intro-grid">
-          <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
-          <motion.div className="intro-copy" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={reveal}>
+          <motion.h2 initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>A life lived<br/>between <em>notes.</em></motion.h2>
+          <motion.div className="intro-copy" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
             <p className="lead">I make music for the in-between moments — the late-night drives, the rooms full of strangers, the seconds that somehow become memories.</p>
             <p>From intimate acoustic sets to festival stages, every performance begins with the same belief: music is a place we can meet, wherever we come from.</p>
             <Link className="text-link" href="/about">A little more about Elliot <ArrowUpRight size={16}/></Link>
@@ -79,7 +80,7 @@ export default function Home() {
           <Image src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=90" alt="Atmospheric live concert stage" fill sizes="100vw"/>
         </div>
         <div className="live-overlay"/>
-        <motion.div className="live-content" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={reveal}>
+        <motion.div className="live-content" initial={reduceMotion ? false : "hidden"} whileInView="visible" viewport={{ once: true }} variants={reveal}>
           <span className="eyebrow"><span className="eyebrow-line"/> THE LIVE EXPERIENCE</span>
           <h2>More than<br/>a <em>setlist.</em></h2>
           <p>Every room has a rhythm. Every crowd has a story. I want to find both.</p>
