@@ -764,3 +764,15 @@ header.site-header,
   padding:0!important;
   transform-origin:50% 50%;
 }
+
+
+/* Inner pages: keep the sticky header transparent and layered over the hero image. */
+.site-header--over-hero{
+  background:transparent!important;
+  color:#fff!important;
+  margin-bottom:-86px;
+  border-bottom:1px solid rgba(255,255,255,.2);
+}
+@media(max-width:650px){
+  .site-header--over-hero{margin-bottom:-72px}
+}
