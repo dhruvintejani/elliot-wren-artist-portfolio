@@ -509,3 +509,13 @@ button:not(.gallery-tile):not(.gallery-filter):not(.gallery-close):not(.gallery-
     transition:none;
   }
 }
+
+/* Keep circular arrow controls steady while only their arrow pivots */
+.track-row>a:hover,
+.formats-grid article>a:hover{
+  transform:none;
+}
+.journal-feature-row:hover .journal-feature-copy .text-link::after,
+.journal-feature-row:focus-visible .journal-feature-copy .text-link::after{
+  transform:scaleX(1);
+}
