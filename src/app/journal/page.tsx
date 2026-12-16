@@ -28,7 +28,7 @@ export default function JournalPage() {
         <span className="inner-hero-index">04 — THE JOURNAL</span>
       </section>
       <section className="journal-list-section section-pad">
-        <div className="section-heading"><div className="section-kicker">A COLLECTION OF THOUGHTS</div><p>Life between<br/>the songs.</p></div>
+        <Reveal className="section-heading"><div className="section-kicker">A COLLECTION OF THOUGHTS</div><p>Life between<br/>the songs.</p></Reveal>
         <Reveal className="journal-list">
           {journalEntries.map((entry, index) => (
             <Link href={`/journal/${entry.slug}`} className="journal-feature-row" key={entry.slug}>
