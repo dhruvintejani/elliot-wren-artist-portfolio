@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/smooth-scroll-provider";
+import { ScrollProgress } from "@/components/scroll-progress";
 
 const display = Cormorant_Garamond({
   variable: "--font-display",
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${sans.variable}`}><SmoothScrollProvider>{children}</SmoothScrollProvider></body>
+      <body className={`${display.variable} ${sans.variable}`}><a className="skip-link" href="#main-content">Skip to content</a><ScrollProgress/><SmoothScrollProvider>{children}</SmoothScrollProvider></body>
     </html>
   );
 }
