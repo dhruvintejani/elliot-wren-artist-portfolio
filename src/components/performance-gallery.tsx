@@ -12,7 +12,7 @@ const photographs = [
   { id: 5, category: "Portraits", title: "Between the songs", image: "photo-1500648767791-00dcc994a43e" },
   { id: 6, category: "Backstage", title: "The quiet in between", image: "photo-1516280440614-37939bbacd81" },
   { id: 7, category: "On stage", title: "A night to remember", image: "photo-1501612780327-45045538702b" },
-  { id: 8, category: "Portraits", title: "A little more Elliot", image: "photo-1534528741775-53994a69daeb" },
+  { id: 8, category: "Portraits", title: "A little more Elliot", image: "photo-1506794778202-cad84cf45f1d" },
   { id: 9, category: "Backstage", title: "Road notes", image: "photo-1500530855697-b586d89ba3ee" }
 ];
 
