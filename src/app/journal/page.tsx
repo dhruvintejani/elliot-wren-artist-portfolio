@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Reveal } from "@/components/reveal";
 
 export const metadata = {
   title: "Journal — Elliot Wren",
@@ -17,7 +18,7 @@ const entries = [
 
 export default function JournalPage() {
   return (
-    <main>
+    <main id="main-content">
       <section className="inner-hero journal-hero">
         <Image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=90" alt="Open road through a wide landscape" fill priority sizes="100vw"/>
         <div className="inner-hero-shade"/>
@@ -31,7 +32,7 @@ export default function JournalPage() {
       </section>
       <section className="journal-list-section section-pad">
         <div className="section-heading"><div className="section-kicker">A COLLECTION OF THOUGHTS</div><p>Life between<br/>the songs.</p></div>
-        <div className="journal-list">
+        <Reveal className="journal-list">
           {entries.map((entry, index) => (
             <article className="journal-feature-row" key={entry.title}>
               <div className="journal-feature-image"><Image src={`https://images.unsplash.com/${entry.image}?auto=format&fit=crop&w=1100&q=85`} alt={entry.title} fill sizes="(max-width: 760px) 100vw, 42vw"/></div>
@@ -39,7 +40,7 @@ export default function JournalPage() {
               <span className="journal-feature-index">0{index+1}</span>
             </article>
           ))}
-        </div>
+        </Reveal>
       </section>
       <SiteFooter/>
     </main>
