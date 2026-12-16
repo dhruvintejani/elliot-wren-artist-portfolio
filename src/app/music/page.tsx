@@ -43,8 +43,8 @@ export default function MusicPage() {
             <h2>Where the<br/><em>Light Gets In</em></h2>
             <p>A song about finding your way back — to a place, a person, or a version of yourself you thought you had lost.</p>
             <div className="release-actions">
-              <a className="text-link" href="https://open.spotify.com/" target="_blank" rel="noreferrer">Listen on Spotify <ArrowUpRight size={16}/></a>
-              <a className="text-link" href="https://music.apple.com/" target="_blank" rel="noreferrer">Apple Music <ArrowUpRight size={16}/></a>
+              <a className="text-link" href="https://open.spotify.com/search/Where%20the%20Light%20Gets%20In%20Elliot%20Wren" target="_blank" rel="noreferrer">Find on Spotify <ArrowUpRight size={16}/></a>
+              <a className="text-link" href="https://music.apple.com/us/search?term=Where%20the%20Light%20Gets%20In%20Elliot%20Wren" target="_blank" rel="noreferrer">Find on Apple Music <ArrowUpRight size={16}/></a>
             </div>
           </div>
         </Reveal>
@@ -58,7 +58,7 @@ export default function MusicPage() {
               <div className="track-title"><h3>{track.title}</h3><p>{track.mood}</p></div>
               <span className="track-type">{track.type}</span>
               <span className="track-year">{track.year}</span>
-              <a href="https://open.spotify.com/" target="_blank" rel="noreferrer" aria-label={`Listen to ${track.title}`}><ArrowUpRight/></a>
+              <a href={`https://open.spotify.com/search/${encodeURIComponent(`${track.title} Elliot Wren`)}`} target="_blank" rel="noreferrer" aria-label={`Search for ${track.title}`}><ArrowUpRight/></a>
             </article>
           ))}
         </Reveal>
