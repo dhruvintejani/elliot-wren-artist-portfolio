@@ -339,3 +339,173 @@ html.lenis.lenis-stopped{overflow:clip}
 .gallery-next{right:3vw}
 .gallery-navigation:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media(max-width:650px){.gallery-navigation{top:auto;bottom:28px;transform:none;width:42px;height:42px}.gallery-navigation:hover{transform:scale(1.05)}.gallery-previous{left:calc(50% - 52px)}.gallery-next{right:calc(50% - 52px)}.gallery-lightbox-caption{bottom:-26px}}
+
+
+/* Static shared header and consistent premium interaction language */
+.site-header{
+  position:relative;
+  inset:auto;
+  width:100%;
+  background:#242521;
+  color:#fff;
+  z-index:20;
+}
+.inner-hero .site-header,
+.story-hero .site-header{
+  position:relative;
+  inset:auto;
+  background:transparent;
+}
+.not-found-page .site-header{
+  position:relative;
+  background:#242521;
+}
+
+/* Shared arrow: diagonal at rest, straight right on hover/focus */
+.lucide-arrow-up-right{
+  transform:rotate(0deg);
+  transform-origin:50% 50%;
+  transition:transform .42s cubic-bezier(.22,1,.36,1);
+}
+a:hover .lucide-arrow-up-right,
+a:focus-visible .lucide-arrow-up-right,
+button:hover .lucide-arrow-up-right,
+button:focus-visible .lucide-arrow-up-right{
+  transform:rotate(45deg);
+}
+
+/* Sweeping underline for editorial and navigation links */
+.header-cta,
+.text-link,
+.light-link,
+.booking-email,
+.story-back-link,
+.story-article-nav a,
+.footer-nav a,
+.footer-bottom>a:not(.wordmark),
+.related-story-link,
+.booking-submit{
+  position:relative;
+  border-bottom:0;
+  text-decoration:none;
+}
+.header-cta::after,
+.text-link::after,
+.light-link::after,
+.booking-email::after,
+.story-back-link::after,
+.story-article-nav a::after,
+.footer-nav a::after,
+.footer-bottom>a:not(.wordmark)::after,
+.related-story-link::after,
+.booking-submit::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:1px;
+  background:currentColor;
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .42s cubic-bezier(.22,1,.36,1);
+}
+.header-cta:hover::after,
+.header-cta:focus-visible::after,
+.text-link:hover::after,
+.text-link:focus-visible::after,
+.light-link:hover::after,
+.light-link:focus-visible::after,
+.booking-email:hover::after,
+.booking-email:focus-visible::after,
+.story-back-link:hover::after,
+.story-back-link:focus-visible::after,
+.story-article-nav a:hover::after,
+.story-article-nav a:focus-visible::after,
+.footer-nav a:hover::after,
+.footer-nav a:focus-visible::after,
+.footer-bottom>a:not(.wordmark):hover::after,
+.footer-bottom>a:not(.wordmark):focus-visible::after,
+.related-story-card:hover .related-story-link::after,
+.related-story-card:focus-visible .related-story-link::after,
+.booking-submit:hover::after,
+.booking-submit:focus-visible::after{
+  transform:scaleX(1);
+}
+.header-cta{padding-bottom:9px}
+.text-link,.light-link{padding-bottom:10px}
+.booking-email{padding-bottom:12px}
+.story-back-link{padding-bottom:7px}
+.story-article-nav a{padding-bottom:7px}
+.footer-nav a{padding-bottom:6px}
+.footer-bottom>a:not(.wordmark){padding-bottom:5px}
+.related-story-link{padding-bottom:6px}
+.booking-submit{padding-bottom:9px}
+
+/* Consistent tactile response for links styled as buttons and native controls */
+button{
+  -webkit-tap-highlight-color:transparent;
+}
+button:not(.gallery-tile):not(.gallery-filter):not(.gallery-close):not(.gallery-navigation):hover{
+  cursor:pointer;
+}
+.menu-toggle{
+  transition:opacity .28s ease,transform .32s cubic-bezier(.22,1,.36,1);
+}
+.menu-toggle:hover{opacity:.72;transform:rotate(-6deg)}
+.round-play:hover{transform:scale(1.08)}
+.circle-link:hover{background:#eee8dc;color:#222;transform:scale(1.06)}
+.contact-orb:hover{transform:scale(1.07) rotate(-8deg);background:#ca8060}
+.showreel-play:hover{background:#fff;color:#222;transform:translate(-50%,-50%) scale(1.08)}
+.gallery-filter{position:relative;overflow:hidden;transition:background .35s,color .35s,border-color .35s,transform .35s}
+.gallery-filter:hover{transform:translateY(-2px)}
+.gallery-close:hover{transform:rotate(90deg);background:#fff;color:#222}
+.gallery-navigation:hover{background:#fff;color:#222}
+.booking-submit:hover{gap:21px;color:#d58a68}
+.track-row>a:hover,
+.formats-grid article>a:hover{
+  background:var(--ink);
+  color:var(--paper);
+}
+.track-row>a .lucide-arrow-up-right,
+.formats-grid article>a .lucide-arrow-up-right,
+.journal-card-arrow .lucide-arrow-up-right{
+  transition:transform .42s cubic-bezier(.22,1,.36,1);
+}
+.track-row>a:hover .lucide-arrow-up-right,
+.formats-grid article>a:hover .lucide-arrow-up-right,
+.journal-card:hover .journal-card-arrow .lucide-arrow-up-right{
+  transform:rotate(45deg);
+}
+.journal-card:hover .journal-card-arrow{background:var(--ink);color:var(--paper);transform:none}
+.journal-card-arrow{transition:background .35s,color .35s,border-color .35s}
+.journal-card-arrow svg{transition:transform .42s cubic-bezier(.22,1,.36,1)}
+
+/* Focus rings remain visible while hover decoration stays subtle */
+.header-cta:focus-visible,
+.text-link:focus-visible,
+.light-link:focus-visible,
+.booking-email:focus-visible,
+.story-back-link:focus-visible,
+.story-article-nav a:focus-visible,
+.footer-nav a:focus-visible,
+.footer-bottom>a:focus-visible,
+.related-story-card:focus-visible .related-story-link,
+.booking-submit:focus-visible{
+  outline-offset:5px;
+}
+@media(prefers-reduced-motion:reduce){
+  .lucide-arrow-up-right,
+  .header-cta::after,
+  .text-link::after,
+  .light-link::after,
+  .booking-email::after,
+  .story-back-link::after,
+  .story-article-nav a::after,
+  .footer-nav a::after,
+  .footer-bottom>a:not(.wordmark)::after,
+  .related-story-link::after,
+  .booking-submit::after{
+    transition:none;
+  }
+}
