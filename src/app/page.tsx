@@ -2,16 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Instagram, Menu, Play, X } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowDown, ArrowUpRight, Menu, Play, X } from "lucide-react";
 import { useState } from "react";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const reduceMotion = useReducedMotion();
-
   const reveal = {
     hidden: { opacity: 0, y: 34, filter: "blur(8px)" },
     visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.9, ease } }
@@ -64,7 +62,7 @@ export default function Home() {
           <motion.div className="intro-copy" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={reveal}>
             <p className="lead">I make music for the in-between moments — the late-night drives, the rooms full of strangers, the seconds that somehow become memories.</p>
             <p>From intimate acoustic sets to festival stages, every performance begins with the same belief: music is a place we can meet, wherever we come from.</p>
-            <a className="text-link" href="#contact">A little more about Elliot <ArrowUpRight size={16}/></a>
+            <Link className="text-link" href="/about">A little more about Elliot <ArrowUpRight size={16}/></Link>
           </motion.div>
         </div>
       </section>
@@ -83,7 +81,7 @@ export default function Home() {
             <span className="tiny-label">A NEW CHAPTER</span>
             <h3>Where the<br/><em>light gets in</em></h3>
             <p>A collection of songs about finding your way back — to a place, a person, or a version of yourself you thought you had lost.</p>
-            <a className="circle-link" href="#contact"><ArrowUpRight size={22}/></a>
+            <Link className="circle-link" href="/music" aria-label="Explore Elliot’s music"><ArrowUpRight size={22}/></Link>
             <span className="track-meta">SINGLE / 04:12 / 2026</span>
           </div>
         </div>
@@ -98,7 +96,7 @@ export default function Home() {
           <span className="eyebrow"><span className="eyebrow-line"/> THE LIVE EXPERIENCE</span>
           <h2>More than<br/>a <em>setlist.</em></h2>
           <p>Every room has a rhythm. Every crowd has a story. I want to find both.</p>
-          <a className="light-link" href="#contact">Bring the music to you <ArrowUpRight size={17}/></a>
+          <Link className="light-link" href="/book">Bring the music to you <ArrowUpRight size={17}/></Link>
         </motion.div>
         <span className="live-caption">ON STAGE · IN THE MOMENT · WITH YOU</span>
       </section>
@@ -106,27 +104,27 @@ export default function Home() {
       <section className="journal section-pad" id="journal">
         <div className="section-heading">
           <div className="section-kicker">03 / NOTES FROM THE ROAD</div>
-          <a className="text-link" href="#contact">All stories <ArrowUpRight size={16}/></a>
+          <Link className="text-link" href="/journal">All stories <ArrowUpRight size={16}/></Link>
         </div>
         <div className="journal-grid">
           <article className="journal-card">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Open road through a quiet landscape" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>FIELD NOTES · 06.18.26</span><h3>The long way<br/>home.</h3><a href="#contact" aria-label="Read The long way home"><ArrowUpRight/></a>
+            <span>FIELD NOTES · 06.18.26</span><h3>The long way<br/>home.</h3><Link href="/journal" aria-label="Read The long way home"><ArrowUpRight/></Link>
           </article>
           <article className="journal-card">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=85" alt="A musician sharing a song on stage" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>ON MUSIC · 05.02.26</span><h3>Why the room<br/>matters.</h3><a href="#contact" aria-label="Read Why the room matters"><ArrowUpRight/></a>
+            <span>ON MUSIC · 05.02.26</span><h3>Why the room<br/>matters.</h3><Link href="/journal" aria-label="Read Why the room matters"><ArrowUpRight/></Link>
           </article>
           <article className="journal-card">
             <div className="journal-image"><Image src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85" alt="Crowd at a music festival" fill sizes="(max-width: 760px) 100vw, 33vw"/></div>
-            <span>ON THE ROAD · 03.21.26</span><h3>A thousand<br/>voices.</h3><a href="#contact" aria-label="Read A thousand voices"><ArrowUpRight/></a>
+            <span>ON THE ROAD · 03.21.26</span><h3>A thousand<br/>voices.</h3><Link href="/journal" aria-label="Read A thousand voices"><ArrowUpRight/></Link>
           </article>
         </div>
       </section>
 
       <footer className="footer section-pad" id="contact">
         <div className="section-kicker">04 / LET’S MAKE A MOMENT</div>
-        <div className="footer-main"><h2>Have a good<br/><em>feeling?</em></h2><a className="contact-orb" href="mailto:hello@elliotwrenmusic.com">LET’S TALK <ArrowUpRight size={18}/></a></div>
+        <div className="footer-main"><h2>Have a good<br/><em>feeling?</em></h2><Link className="contact-orb" href="/book">LET’S TALK <ArrowUpRight size={18}/></Link></div>
         <div className="footer-bottom"><Link href="/" className="wordmark">EW<span>.</span></Link><span>INDEPENDENTLY MADE · EVERYWHERE PLAYED</span><a href="https://instagram.com" target="_blank" rel="noreferrer">INSTAGRAM <ArrowUpRight size={13}/></a><span>© 2026 ELLIOT WREN</span></div>
       </footer>
     </main>
