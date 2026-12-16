@@ -52,6 +52,7 @@ export default async function JournalStoryPage({ params }: JournalStoryProps) {
 
   return (
     <main id="main-content">
+      <SiteHeader/>
       <section className="story-hero">
         <Image
           src={`https://images.unsplash.com/${entry.image}?auto=format&fit=crop&w=2200&q=90`}
@@ -61,7 +62,6 @@ export default async function JournalStoryPage({ params }: JournalStoryProps) {
           sizes="100vw"
         />
         <div className="inner-hero-shade"/>
-        <SiteHeader/>
         <div className="story-hero-copy">
           <Link className="story-back-link" href="/journal"><ArrowLeft size={15}/> BACK TO JOURNAL</Link>
           <span className="eyebrow"><span className="eyebrow-line"/> {entry.category} · {entry.date}</span>
