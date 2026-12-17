@@ -1,20 +1,11 @@
-import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/smooth-scroll-provider";
 import { ScrollProgress } from "@/components/scroll-progress";
 
-const display = Cormorant_Garamond({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"]
-});
-
-const sans = DM_Sans({
-  variable: "--font-sans",
-  subsets: ["latin"]
-});
+export const viewport: Viewport = {
+  themeColor: "#242521",
+};
 
 export const metadata: Metadata = {
   title: "Elliot Wren — Singer, Performer & Storyteller",
@@ -39,7 +30,15 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${sans.variable}`}><a className="skip-link" href="#main-content">Skip to content</a><ScrollProgress/><SmoothScrollProvider>{children}</SmoothScrollProvider></body>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body><a className="skip-link" href="#main-content">Skip to content</a><ScrollProgress/><SmoothScrollProvider>{children}</SmoothScrollProvider></body>
     </html>
   );
 }
