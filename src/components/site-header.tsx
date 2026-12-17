@@ -34,7 +34,7 @@ export function SiteHeader() {
   const overlaysHero = pathname !== "/" && ["/about", "/music", "/live", "/journal", "/gallery", "/book"].some((route) => pathname === route || pathname.startsWith(`${route}/`));
 
   return (
-    <header className={overlaysHero ? "site-header site-header--over-hero" : "site-header"}>
+    <header className={`site-header${overlaysHero ? " site-header--over-hero" : ""}${open ? " menu-open" : ""}`}>
       <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
       <nav className={open ? "nav-links open" : "nav-links"} aria-label="Main navigation" id="primary-navigation">
         {links.map((link) => {
