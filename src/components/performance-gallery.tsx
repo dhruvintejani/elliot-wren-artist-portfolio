@@ -169,12 +169,13 @@ export function PerformanceGallery() {
               src={`https://images.unsplash.com/${active.image}?auto=format&fit=crop&w=2200&q=90`}
               alt={active.title}
               fill
-              sizes="90vw"
+              sizes="(max-width: 700px) 100vw, 90vw"
+              priority
             />
-            <div className="gallery-lightbox-caption">
-              <span>{active.category}</span>
-              <strong id="gallery-dialog-title">{active.title}</strong>
-            </div>
+          </div>
+          <div className="gallery-lightbox-caption">
+            <span>{active.category}</span>
+            <strong id="gallery-dialog-title">{active.title}</strong>
           </div>
           <button
             className="gallery-navigation gallery-next"
