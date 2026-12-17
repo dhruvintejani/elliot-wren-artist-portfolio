@@ -31,6 +31,15 @@ export function SiteHeader() {
 
   useEffect(() => setOpen(false), [pathname]);
 
+  useEffect(() => {
+    if (!open) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open]);
+
   const overlaysHero = pathname !== "/" && ["/about", "/music", "/live", "/journal", "/gallery", "/book"].some((route) => pathname === route || pathname.startsWith(`${route}/`));
 
   return (
