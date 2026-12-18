@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { createPortal } from "react-dom";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
@@ -21,14 +20,14 @@ export function SiteHeader() {
 
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && open) {
+      if (event.key === "Escape") {
         setOpen(false);
         menuToggleRef.current?.focus();
       }
     };
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [open]);
+  }, []);
 
   useEffect(() => setOpen(false), [pathname]);
 
@@ -44,49 +43,28 @@ export function SiteHeader() {
   const overlaysHero = pathname !== "/" && ["/about", "/music", "/live", "/journal", "/gallery", "/book"].some((route) => pathname === route || pathname.startsWith(route + "/"));
 
   return (
-    <>
-      <header className={"site-header" + (overlaysHero ? " site-header--over-hero" : "") + (open ? " menu-open" : "")}>
-        <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
-        <nav className="nav-links" aria-label="Main navigation" id="primary-navigation">
-          {links.map((link) => {
-            const isActive = pathname === link.href || pathname.startsWith(link.href + "/");
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={isActive ? "active" : undefined}
-                aria-current={isActive ? "page" : undefined}
-                onClick={() => setOpen(false)}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
-        </nav>
-        <Link className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></Link>
-        <button ref={menuToggleRef} className="menu-toggle" type="button" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls={open ? "mobile-navigation" : "primary-navigation"}>
-          {open ? <X/> : <Menu/>}
-        </button>
-      </header>
-      {open && createPortal(
-        <nav className="mobile-menu-panel" aria-label="Mobile navigation" id="mobile-navigation">
-          {links.map((link) => {
-            const isActive = pathname === link.href || pathname.startsWith(link.href + "/");
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={isActive ? "active" : undefined}
-                aria-current={isActive ? "page" : undefined}
-                onClick={() => setOpen(false)}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
-        </nav>,
-        document.body
-      )}
-    </>
+    <header className={"site-header" + (overlaysHero ? " site-header--over-hero" : "") + (open ? " menu-open" : "")}>
+      <Link href="/" className="wordmark" aria-label="Elliot Wren home">EW<span>.</span></Link>
+      <nav className={open ? "nav-links open" : "nav-links"} aria-label="Main navigation" id="primary-navigation">
+        {links.map((link) => {
+          const isActive = pathname === link.href || pathname.startsWith(link.href + "/");
+          return (
+          <Link
+            key={link.href}
+            href={link.href}
+            className={isActive ? "active" : undefined}
+            aria-current={isActive ? "page" : undefined}
+            onClick={() => setOpen(false)}
+          >
+            {link.label}
+          </Link>
+          );
+        })}
+      </nav>
+      <Link className="header-cta" href="/book">Let’s talk <ArrowUpRight size={15}/></Link>
+      <button ref={menuToggleRef} className="menu-toggle" type="button" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="primary-navigation">
+        {open ? <X/> : <Menu/>}
+      </button>
+    </header>
   );
 }
