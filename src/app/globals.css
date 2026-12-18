@@ -893,3 +893,50 @@ header.site-header,
   .gallery-lightbox{animation:none!important}
   .nav-links.open,.nav-links.open a{animation:none!important}
 }
+
+
+/* Mobile menu is portalled to the document body so it stays fixed to the viewport,
+   even when a page section or smooth-scroll wrapper has its own positioning context. */
+.mobile-menu-panel{display:none}
+@media(max-width:650px){
+  .mobile-menu-panel{
+    display:flex!important;
+    position:fixed!important;
+    top:72px!important;
+    right:0!important;
+    bottom:0!important;
+    left:0!important;
+    z-index:1300!important;
+    width:100%!important;
+    max-height:calc(100dvh - 72px)!important;
+    flex-direction:column;
+    align-items:stretch;
+    gap:25px;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+    padding:26px 7vw calc(30px + env(safe-area-inset-bottom));
+    margin:0!important;
+    background:#22231f!important;
+    color:#fff!important;
+    animation:mobileMenuEnter .32s cubic-bezier(.22,1,.36,1) both;
+  }
+  .mobile-menu-panel a{
+    display:block;
+    flex:0 0 auto;
+    width:100%;
+    padding:4px 0;
+    font-size:13px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    animation:mobileMenuItemEnter .38s cubic-bezier(.22,1,.36,1) both;
+  }
+  .mobile-menu-panel a:nth-child(2){animation-delay:35ms}
+  .mobile-menu-panel a:nth-child(3){animation-delay:70ms}
+  .mobile-menu-panel a:nth-child(4){animation-delay:105ms}
+  .mobile-menu-panel a:nth-child(5){animation-delay:140ms}
+  .mobile-menu-panel a.active{color:#d58a68}
+}
+@media(prefers-reduced-motion:reduce){
+  .mobile-menu-panel,.mobile-menu-panel a{animation:none!important}
+}
